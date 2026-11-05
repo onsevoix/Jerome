@@ -110,6 +110,10 @@ export default function Step5Formulaire({ vocalFile, onBack }) {
           onChange={updateField("instagram")}
           required
         />
+        <p className="field__hint">
+          Indiquez un compte valide : c’est là que nous vous annoncerons la sortie de votre
+          épisode, si vous êtes retenu⋅e.
+        </p>
         <p className="field__hint">🔒 Reste confidentiel, ne sera jamais partagé.</p>
       </div>
 
