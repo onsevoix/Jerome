@@ -44,3 +44,8 @@ npm run dev
   rédigée à partir de la bio Instagram, à ajuster librement).
 - Le logo dans `client/public/logo.jpg` est la photo de profil Instagram en basse
   résolution (150×150) — à remplacer par un fichier logo haute qualité si vous en avez un.
+
+## Entretien (hébergement gratuit)
+
+- Supabase met le projet en pause après 7 jours sans activité : la tâche « Keep Supabase project active » (`.github/workflows/keep-supabase-alive.yml`) l'appelle tous les 2 jours.
+- GitHub coupe les tâches programmées après 60 jours sans modification du dépôt. En cas de mail d'avertissement : envoyer une modification au dépôt, ou réactiver la tâche dans l'onglet Actions.
